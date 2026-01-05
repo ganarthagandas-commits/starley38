@@ -1,0 +1,65 @@
+ body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        display: flex; /* Menggunakan flexbox untuk layout */
+        background-color: #f4f4f4;
+      }
+
+      .sidebar {
+        width: 250px;
+        background-color: #333;
+        color: white;
+        padding: 20px;
+        box-sizing: border-box; /* Padding dihitung dalam lebar */
+        flex-shrink: 0; /* Mencegah sidebar mengecil */
+      }
+
+      .sidebar-image {
+        width: 100%; /* Gambar mengisi lebar sidebar */
+        height: auto;
+        margin-bottom: 15px;
+        border-radius: 5px; /* Sedikit lengkungan pada gambar */
+      }
+
+      .sidebar-title {
+        font-weight: bold;
+        font-size: 1.5em;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+
+      .sidebar-item {
+        display: block;
+        padding: 5px 0;
+        color: #ccc;
+        line-height: 1.4;
+      }
+
+      .content-area {
+        flex-grow: 1; /* Konten mengisi sisa ruang */
+        padding: 20px 40px;
+        background-color: #fff;
+        line-height: 1.6;
+        color: #333;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sedikit bayangan pada area konten */
+      }
+
+      .content-area h1 {
+        color: #0056b3;
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 2.5rem;
+        margin-top: 0;
+      }
+
+      .content-area h2 {
+        color: #0056b3;
+        margin-bottom: 20px;
+        font-size: 1rem;
+        margin: 0;
+      }
+
+      .content-area p {
+        margin-bottom: 1em;
+        text-align: justify;
+      }
